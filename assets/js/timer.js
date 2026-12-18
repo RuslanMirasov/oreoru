@@ -23,6 +23,9 @@ const initTimerLine = (timerWrapper) => {
 
   const resize = () => {
     const { offsetWidth: width, offsetHeight: height } = timerWrapper;
+
+    if (width <= LINE_WIDTH || height <= LINE_WIDTH) return;
+
     const innerWidth = width - LINE_WIDTH;
     const innerHeight = height - LINE_WIDTH;
 
