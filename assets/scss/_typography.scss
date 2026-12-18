@@ -1,0 +1,32 @@
+.section-title {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  background: var(--gradient);
+  &.mb {
+    margin-bottom: 60px;
+    @media (max-width: 767px) {
+      margin-bottom: 40px;
+    }
+  }
+}
+
+.title {
+  display: block;
+  width: 100%;
+  font-size: myclamp(32px, 40px, 1440px, 1440px);
+  line-height: 1.1;
+
+  &.ta--c {
+    text-align: center;
+  }
+
+  &.title--65 {
+    font-size: myclamp(24px, 65px, 1440px, 1440px);
+  }
+
+  &.title--20 {
+    font-size: 20px;
+  }
+}

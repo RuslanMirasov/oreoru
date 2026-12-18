@@ -1,0 +1,101 @@
+.accordeons {
+  margin-top: 60px;
+  @media (max-width: 767px) {
+    margin-top: 40px;
+  }
+}
+
+.accordeon {
+  display: block;
+  width: 100%;
+  border-bottom: 1px dashed var(--white);
+  &:first-child {
+    border-top: 1px dashed var(--white);
+  }
+  &.open {
+    .question {
+      &:after {
+        transform: rotate(180deg);
+      }
+    }
+  }
+  .question {
+    display: flex;
+    position: relative;
+    width: 100%;
+    justify-content: flex-start;
+    align-items: center;
+    align-content: center;
+    padding: 50px 0px 50px 0px;
+    position: relative;
+    font-weight: 500;
+    font-family: var(--oreo);
+    font-size: 20px;
+    text-transform: uppercase;
+    cursor: pointer;
+
+    &:after {
+      content: '';
+      width: 50px;
+      height: 30px;
+      background: url('../img/svg/arrow-down.svg') no-repeat center center/cover;
+      position: relative;
+      pointer-events: none;
+      transform: rotate(0deg);
+      margin-left: 10px;
+    }
+    > * {
+      pointer-events: none;
+    }
+    @media (max-width: 1279px) {
+      padding: 40px 0px 40px 0px;
+    }
+    @media (max-width: 767px) {
+      padding: 30px 0px 30px 0px;
+    }
+  }
+
+  .answer {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    height: 0px;
+    transition: 0.3s;
+    .answer__content {
+      display: flex;
+      position: relative;
+      width: 100%;
+      flex-direction: column;
+      gap: 30px;
+      padding-bottom: 50px;
+      @media (max-width: 1279px) {
+        padding-bottom: 40px;
+        gap: 24px;
+      }
+
+      p,
+      li {
+        display: block;
+        position: relative;
+        font-size: 20px;
+        line-height: 1.4;
+        a {
+          text-decoration: underline;
+        }
+        @media (max-width: 1279px) {
+          font-size: 16px;
+        }
+      }
+
+      strong {
+        margin-bottom: -20px;
+        @media (max-width: 1279px) {
+          font-size: 16px;
+        }
+        @media (max-width: 767px) {
+          margin-bottom: -10px;
+        }
+      }
+    }
+  }
+}

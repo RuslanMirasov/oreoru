@@ -1,0 +1,158 @@
+:root {
+  --oreo: 'pluto-oreo', sans-serif;
+  --sans: 'pluto-sans-cond-regular', sans-serif;
+  --inter: 'inter-semibold', sans-serif;
+  --cyr: 'oreo-cyr', sans-serif;
+  --white: #ffffff;
+  --black: #323b42;
+  --blue: #0150e9;
+  --blue-dark: #0e14a5;
+  --blue-light: #4dbcec;
+  --blue-text: #0150ea;
+  --red: #ff337a;
+  --invalid: #ec1d2f;
+  --grey: #adb1b3;
+  --grey-dark: rgba(50, 59, 66, 0.8);
+  --grey-light: #f4f4f4;
+  --gradient:
+    linear-gradient(4deg, rgba(255, 51, 224, 0) 0%, rgba(255, 40, 173, 1) 100%), linear-gradient(-8deg, rgba(255, 51, 122, 0) 0%, rgba(255, 174, 202, 1) 100%), var(--red);
+  --gradient-invers:
+    linear-gradient(4deg, rgba(255, 40, 173, 1) 0%, rgba(255, 51, 224, 0) 100%), linear-gradient(-8deg, rgba(255, 174, 202, 1) 0%, rgba(255, 51, 122, 0) 100%), var(--red);
+}
+
+@import 'fonts';
+@import 'reset';
+@import 'animations';
+@import 'preloader';
+@import 'swiper';
+@import 'main';
+@import 'oreomatch';
+
+/* Отступы голубой плашки от шапки и футера */
+.main--cookies .section--post {
+  margin-top: 104px;
+  margin-bottom: 40px;
+}
+.main--cookies .cookies-post-title {
+  margin: 0 0 1em;
+  background: none;
+  text-align: left;
+  padding: 0;
+}
+.main--cookies .cookies-post-title .title {
+  margin: 0;
+  font-family: var(--oreo);
+  text-align: left;
+}
+@media (max-width: 767px) {
+  .main--cookies .section--post {
+    margin-top: 88px;
+    margin-bottom: 24px;
+  }
+}
+/* Контент статьи */
+.cookies-article {
+  color: var(--blue-dark);
+  font-size: 20px;
+  line-height: 1.4;
+}
+.cookies-article p,
+.cookies-article b {
+  margin: 0 0 1em;
+}
+.cookies-article ul {
+  margin: 0 0 1em;
+  padding-left: 1.5em;
+}
+.cookies-article .table-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1em 0;
+}
+.cookies-article table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  min-width: 560px;
+}
+.cookies-article th,
+.cookies-article td {
+  border: 1px solid var(--blue-dark);
+  padding: 10px;
+  text-align: left;
+}
+.cookies-article th {
+  background: rgba(0, 0, 0, 0.06);
+  font-family: var(--oreo);
+}
+.cookies-article a {
+  color: var(--blue-text);
+  text-decoration: underline;
+}
+.cookies-article caption {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+@media (max-width: 767px) {
+  .cookies-article {
+    font-size: 16px;
+  }
+  .cookies-article .table-wrapper {
+    margin: 1em -20px;
+    padding: 0 20px;
+  }
+  .cookies-article table {
+    font-size: 13px;
+    min-width: 480px;
+  }
+  .cookies-article th,
+  .cookies-article td {
+    padding: 6px 8px;
+  }
+}
+
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy h5,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy h6,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy li,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy p,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy a,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy span,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy td,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy #cookie-policy-description {
+  color: var(--blue-dark);
+  font-family: var(--sans);
+}
+
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy #cookie-policy-description,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy .ot-sdk-cookie-policy-group-desc,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy .ot-table-header,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy a,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy span,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy td {
+  font-size: 16px;
+}
+
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy .ot-sdk-cookie-policy-group {
+  font-size: 16px;
+  margin-bottom: 0.6em;
+  font-family: var(--oreo);
+  color: var(--blue-dark);
+  font-weight: 900;
+}
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy table th {
+  background-color: rgba(0, 0, 0, 0) !important;
+  background: none !important;
+}
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy a,
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy a:hover {
+  background: none;
+  background-color: rgba(0, 0, 0, 0);
+}
+
+#ot-sdk-cookie-policy-v2.ot-sdk-cookie-policy th {
+  color: var(--blue-dark);
+}
+.post .ot-table-header.ot-cookies {
+  background-color: rgba(0, 0, 0, 0) !important;
+  background: none !important;
+}
