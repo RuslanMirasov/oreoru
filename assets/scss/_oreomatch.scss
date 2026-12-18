@@ -11,11 +11,7 @@ $oreomatch-mobile-mq: '(max-width: 767px), (max-width: 1023px) and (orientation:
 }
 
 @function m($px) {
-  @return min(
-    #{$px * $oreomatch-mobile-max-scale}px,
-    #{math.div($px * 100, $oreomatch-mobile)}vw,
-    #{math.div($px * 100, $oreomatch-mobile-height)}svh
-  );
+  @return min(#{$px * $oreomatch-mobile-max-scale}px, #{math.div($px * 100, $oreomatch-mobile)}vw, #{math.div($px * 100, $oreomatch-mobile-height)}svh);
 }
 
 body.page-oreomatch {

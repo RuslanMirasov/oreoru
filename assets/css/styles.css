@@ -4399,7 +4399,7 @@ body.page-oreomatch {
 }
 @media (max-width: 767px), (max-width: 1023px) and (orientation: portrait) {
   .section-oreomatch {
-    padding: min(32px, 5.3333333333vw) 0;
+    padding: min(32px, 5.3333333333vw, 2.5svh) 0;
   }
   .section-oreomatch__container {
     -webkit-box-pack: center;
@@ -4407,10 +4407,11 @@ body.page-oreomatch {
             justify-content: center;
   }
   .oreomatch {
-    width: min(600px, 100vw);
+    width: min(600px, 100vw, 46.875svh);
+    padding-left: 0;
   }
   .oreomatch__logo {
-    width: min(537.6px, 89.6vw);
+    width: min(544px, 90.6666666667vw, 42.5svh);
   }
   .oreomatch__background {
     position: relative;
@@ -4418,24 +4419,24 @@ body.page-oreomatch {
     top: auto;
     -ms-flex-item-align: start;
         align-self: flex-start;
-    width: min(904px, 150.6666666667vw);
-    margin: min(-112px, -18.6666666667vw) 0 min(-28.8px, -4.8vw) min(-105.6px, -17.6vw);
+    width: min(904px, 150.6666666667vw, 70.625svh);
+    margin: calc(-1 * min(115.2px, 19.2vw, 9svh)) 0 calc(-1 * min(28.8px, 4.8vw, 2.25svh)) calc(-1 * min(105.6px, 17.6vw, 8.25svh));
     -webkit-transform: none;
         -ms-transform: none;
             transform: none;
   }
   .oreomatch__title {
     margin-top: 0;
-    font-size: min(43.2px, 7.2vw);
-    line-height: min(44.8px, 7.4666666667vw);
+    font-size: min(43.2px, 7.2vw, 3.375svh);
+    line-height: min(44.8px, 7.4666666667vw, 3.5svh);
   }
   .oreomatch__timer {
-    margin-top: min(25.6px, 4.2666666667vw);
-    gap: min(19.2px, 3.2vw);
-    padding: min(41.6px, 6.9333333333vw) min(48px, 8vw);
+    margin-top: min(25.6px, 4.2666666667vw, 2svh);
+    gap: min(19.2px, 3.2vw, 1.5svh);
+    padding: min(41.6px, 6.9333333333vw, 3.25svh) min(48px, 8vw, 3.75svh);
   }
   .oreomatch__timer li {
-    font-size: min(83.2px, 13.8666666667vw);
+    font-size: min(83.2px, 13.8666666667vw, 6.5svh);
   }
 }
 /* Отступы голубой плашки от шапки и футера */
