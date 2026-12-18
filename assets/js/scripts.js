@@ -12,7 +12,7 @@ fixHeaderOnScroll();
 initSliders();
 initAccordeons();
 initDownloadPdf();
-initTimer('01.01.2027 23:59');
+initTimer('31.01.2027 23:59');
 
 setTimeout(() => {
   hidePreloader();

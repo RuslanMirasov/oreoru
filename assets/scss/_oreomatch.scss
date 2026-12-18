@@ -4,7 +4,7 @@ $oreomatch-desktop: 1440;
 $oreomatch-mobile: 375;
 $oreomatch-mobile-height: 800;
 $oreomatch-mobile-max-scale: 1.6;
-$oreomatch-mobile-mq: '(max-width: 767px), (max-width: 1023px) and (orientation: portrait)';
+$oreomatch-mobile-mq: '(max-width: 1023px) and (orientation: portrait)';
 
 @function d($px) {
   @return min(#{$px}px, #{math.div($px * 100, $oreomatch-desktop)}vw);
@@ -168,11 +168,13 @@ body.page-oreomatch {
 
 @media #{$oreomatch-mobile-mq} {
   .section-oreomatch {
+    align-items: stretch;
     padding: m(20) 0;
   }
 
   .section-oreomatch__container {
     justify-content: center;
+    align-items: stretch;
   }
 
   .oreomatch {
@@ -188,9 +190,11 @@ body.page-oreomatch {
     position: relative;
     left: auto;
     top: auto;
-    align-self: flex-start;
-    width: m(565);
-    margin: calc(-1 * #{m(72)}) 0 calc(-1 * #{m(18)}) calc(-1 * #{m(66)});
+    width: m(564);
+    display: flex;
+    flex: 1 0 auto;
+    align-items: center;
+    margin: calc(-1 * #{m(72)}) 0 calc(-1 * #{m(18)});
     transform: none;
   }
 

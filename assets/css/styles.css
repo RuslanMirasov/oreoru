@@ -4397,14 +4397,20 @@ body.page-oreomatch {
     stroke-dashoffset: -100;
   }
 }
-@media (max-width: 767px), (max-width: 1023px) and (orientation: portrait) {
+@media (max-width: 1023px) and (orientation: portrait) {
   .section-oreomatch {
+    -webkit-box-align: stretch;
+        -ms-flex-align: stretch;
+            align-items: stretch;
     padding: min(32px, 5.3333333333vw, 2.5svh) 0;
   }
   .section-oreomatch__container {
     -webkit-box-pack: center;
         -ms-flex-pack: center;
             justify-content: center;
+    -webkit-box-align: stretch;
+        -ms-flex-align: stretch;
+            align-items: stretch;
   }
   .oreomatch {
     width: min(600px, 100vw, 46.875svh);
@@ -4417,10 +4423,17 @@ body.page-oreomatch {
     position: relative;
     left: auto;
     top: auto;
-    -ms-flex-item-align: start;
-        align-self: flex-start;
-    width: min(904px, 150.6666666667vw, 70.625svh);
-    margin: calc(-1 * min(115.2px, 19.2vw, 9svh)) 0 calc(-1 * min(28.8px, 4.8vw, 2.25svh)) calc(-1 * min(105.6px, 17.6vw, 8.25svh));
+    width: min(902.4px, 150.4vw, 70.5svh);
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-flex: 1;
+        -ms-flex: 1 0 auto;
+            flex: 1 0 auto;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    margin: calc(-1 * min(115.2px, 19.2vw, 9svh)) 0 calc(-1 * min(28.8px, 4.8vw, 2.25svh));
     -webkit-transform: none;
         -ms-transform: none;
             transform: none;
