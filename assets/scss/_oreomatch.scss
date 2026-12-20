@@ -4,6 +4,7 @@ $oreomatch-desktop: 1440;
 $oreomatch-mobile: 375;
 $oreomatch-mobile-height: 800;
 $oreomatch-mobile-max-scale: 1.6;
+$oreomatch-timer-track: 6px;
 $oreomatch-mobile-mq: '(max-width: 1023px) and (orientation: portrait)';
 
 @function d($px) {
@@ -96,18 +97,15 @@ body.page-oreomatch {
   align-items: center;
   gap: d(20);
   background: #f8c9df;
-  border-radius: 100px;
-  padding: d(42) d(45) d(40);
+  border-radius: 9999px;
+  padding: d(30) d(50);
   &:before {
     content: '';
     position: absolute;
-    left: 6px;
-    top: 6px;
-    z-index: 1;
-    width: calc(100% - 12px);
-    height: calc(100% - 12px);
+    inset: $oreomatch-timer-track;
+    z-index: 2;
     background: #0047d9;
-    border-radius: 100px;
+    border-radius: 9999px;
   }
 
   li {
@@ -115,19 +113,29 @@ body.page-oreomatch {
     position: relative;
     z-index: 3;
     font-family: var(--cyr);
-    font-weight: 400;
     font-size: d(84);
+    font-weight: 400;
     line-height: 1;
     color: #ffffff;
     text-transform: uppercase;
+    text-align: center;
+    p {
+      display: block;
+      font-size: d(84);
+    }
+    span {
+      display: block;
+      font-size: 22px;
+      line-height: 1;
+    }
     &.dots {
-      transform: translateY(-8%);
+      transform: translateY(-4%);
     }
 
     &.oreomatch__timer-line {
       position: absolute;
       inset: 0;
-      z-index: 2;
+      z-index: 1;
       pointer-events: none;
     }
   }
@@ -142,7 +150,7 @@ body.page-oreomatch {
   &-line rect {
     fill: none;
     stroke: #e6007e;
-    stroke-width: 6;
+    stroke-width: $oreomatch-timer-track + 1;
     stroke-linecap: round;
     stroke-dasharray: 50 50;
     animation: oreomatch-timer-run 4s linear infinite;
@@ -207,10 +215,17 @@ body.page-oreomatch {
   .oreomatch__timer {
     margin-top: m(16);
     gap: m(12);
-    padding: m(26) m(30);
+    padding: m(20) m(34);
 
     li {
-      font-size: m(52);
+      p {
+        font-size: m(52);
+      }
+      span {
+        font-size: m(16);
+        line-height: 1;
+        text-transform: uppercase;
+      }
     }
   }
 }
